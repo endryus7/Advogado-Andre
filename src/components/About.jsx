@@ -9,7 +9,7 @@ const pillars = [
   "Atendimento humanizado",
   "Defesa personalizada",
   "Estratégia jurídica",
-  "Compromisso com resultados",
+  "Compromisso ético",
 ];
 
 const indicators = [

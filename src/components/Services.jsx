@@ -13,7 +13,7 @@ export default function Services() {
         <SectionTitle
           eyebrow="Áreas de Atuação"
           title="Serviços em Advocacia Criminal"
-          subtitle="Atuação técnica em todas as fases do processo, com foco em resultados concretos e proteção dos seus direitos."
+          subtitle="Atuação técnica em todas as fases do processo, com atuação personalizada em busca da proteção dos seus direitos."
         />
 
         <div className={styles.grid}>
